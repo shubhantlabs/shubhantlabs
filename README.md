@@ -1,39 +1,44 @@
 # Shubhant Labs
 
-**Building at the intersection of AI, media, and technology.**
+**We build professional websites that help businesses grow.**
 
-Shubhant Labs is a startup by **Shubham Gajul** creating Hindi-first digital products and stories — AI-assisted filmmaking, science and future-tech content, and trend explainers for India.
-
-*Shubh kahaniyan, bina ant ke — good stories, without end.*
+Shubhant Labs is a website-building startup founded by **Shubham Gajul** in India. We design and develop fast, modern, mobile-friendly websites for startups, businesses, creators, and brands.
 
 ## What we build
 
-### 🎬 SHUBHANT STUDIOS
-Our production house for historic, love story, suspense, thriller, action, and futuristic films, made with realistic AI-assisted CGI.
+- 🌐 **Business websites** — professional online presence for companies and local businesses
+- 🚀 **Startup & landing pages** — pages built to explain your product and convert visitors into customers
+- 🛒 **E-commerce websites** — online stores with product pages and checkout flows
+- 🎨 **Portfolio websites** — for creators, freelancers, and professionals
+- 🔄 **Website redesigns** — old websites rebuilt with a modern look and better speed
+- 🛠️ **Maintenance & support** — updates, fixes, and improvements after launch
 
-### 🚀 BeyondRealityStoriesHQ
-Hindi science and future-tech videos and Shorts — one universe, infinite journeys.
-- YouTube: [@BeyondRealityStoriesHQ](https://www.youtube.com/@BeyondRealityStoriesHQ)
+## Why Shubhant Labs
 
-### 📈 Kyun Trend Hai?
-India's trending topics explained in simple Hindi — why it's trending, what's happening now, and what could happen next.
-*Scroll roko, sach suno!*
-- Instagram: [@kyuntrendhai](https://www.instagram.com/kyuntrendhai)
+- **Design that builds trust** — clean, professional layouts that make your business look serious
+- **Fast and mobile-first** — websites that load quickly and work beautifully on every device
+- **Built to convert** — clear calls to action, contact forms, and WhatsApp/enquiry flows
+- **SEO-ready structure** — proper headings, metadata, and performance basics from day one
+- **Honest communication** — clear scope, clear timelines, no confusion
 
-## Focus areas
+## Our process
 
-- AI-assisted filmmaking and CGI visuals
-- Hindi science & future-tech storytelling
-- Short-form video systems: hooks, retention, analytics-led iteration
-- Web products and experiments
+1. **Understand** — your business, your customers, and what the website must achieve
+2. **Design** — layout, colours, and content structure approved by you
+3. **Build** — development with clean, maintainable code
+4. **Launch** — testing on mobile and desktop, then go live
+5. **Support** — updates and improvements as your business grows
 
-## Tech
+## Tech we work with
 
-PHP · JavaScript · HTML · CSS/SCSS · Python · React / TypeScript
+HTML · CSS/SCSS · JavaScript · TypeScript · React · PHP · Python
 
-## Connect
+## Start a project
 
-- Founder: Shubham Gajul
+Have a business that needs a professional website, or an old website that needs a fresh start?
+
+- Founder: **Shubham Gajul**
 - LinkedIn: [Shubham Gajul](https://www.linkedin.com/in/shubham-gajul-b55aba1a1)
-- YouTube: [BeyondRealityStoriesHQ](https://www.youtube.com/@BeyondRealityStoriesHQ)
-- Instagram: [@kyuntrendhai](https://www.instagram.com/kyuntrendhai)
+- Location: India, working with clients everywhere
+
+*Shubhant Labs — your business, professionally online.*
