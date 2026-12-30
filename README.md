@@ -1,16 +1,39 @@
-## Hi there 👋
+# Shubhant Labs
 
-<!--
-**shubhantlabs/shubhantlabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building at the intersection of AI, media, and technology.**
 
-Here are some ideas to get you started:
+Shubhant Labs is a startup by **Shubham Gajul** creating Hindi-first digital products and stories — AI-assisted filmmaking, science and future-tech content, and trend explainers for India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Shubh kahaniyan, bina ant ke — good stories, without end.*
+
+## What we build
+
+### 🎬 SHUBHANT STUDIOS
+Our production house for historic, love story, suspense, thriller, action, and futuristic films, made with realistic AI-assisted CGI.
+
+### 🚀 BeyondRealityStoriesHQ
+Hindi science and future-tech videos and Shorts — one universe, infinite journeys.
+- YouTube: [@BeyondRealityStoriesHQ](https://www.youtube.com/@BeyondRealityStoriesHQ)
+
+### 📈 Kyun Trend Hai?
+India's trending topics explained in simple Hindi — why it's trending, what's happening now, and what could happen next.
+*Scroll roko, sach suno!*
+- Instagram: [@kyuntrendhai](https://www.instagram.com/kyuntrendhai)
+
+## Focus areas
+
+- AI-assisted filmmaking and CGI visuals
+- Hindi science & future-tech storytelling
+- Short-form video systems: hooks, retention, analytics-led iteration
+- Web products and experiments
+
+## Tech
+
+PHP · JavaScript · HTML · CSS/SCSS · Python · React / TypeScript
+
+## Connect
+
+- Founder: Shubham Gajul
+- LinkedIn: [Shubham Gajul](https://www.linkedin.com/in/shubham-gajul-b55aba1a1)
+- YouTube: [BeyondRealityStoriesHQ](https://www.youtube.com/@BeyondRealityStoriesHQ)
+- Instagram: [@kyuntrendhai](https://www.instagram.com/kyuntrendhai)
